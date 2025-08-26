@@ -1,0 +1,92 @@
+*{
+    margin: 0%;
+    padding: 0%;
+}
+body{
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZAEQGTrVrdRprRAhOMcIDimtAZX8WbB5ddw&usqp=CAU);
+    background-size: cover;
+}
+.second{
+    width: 50%;
+    height: 600px;
+    background-color: #d7e6ea;
+
+   border:none;
+   box-shadow: 20px 20px 20px  grey;
+    border-radius: 30px;
+    margin-left: 500px;
+    margin-top: 100px;
+}
+.second h2{
+    color: brown;
+    text-align: center;
+}
+.second h1{
+    text-align: center;
+    padding-top: 1%;
+    font-size: 40px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+
+}
+.second p{
+    text-align: center;
+    font-size: 26px;
+}
+.third {
+    padding-top: 5%;
+    margin-left: 4%;
+    font-size: 25px;
+    display: flex;
+
+}
+.third input{
+    height: 50px;
+    width: 300px;
+    border-radius: 30px;
+}
+.third input::placeholder{
+       font-size: 22px;
+       text-align: center;
+}
+.third3{
+    font-size: 25px;
+    display:flex;
+     margin-left: 4%;
+     padding-top: 5%;
+    
+
+}
+.third3 input{
+    height: 50px;
+    width: 300px;
+    border-radius: 30px;
+}
+.third3 input::placeholder{
+       font-size: 22px;
+       text-align: center;
+}
+
+.third5{
+    font-size: 30px;
+    padding-left: 300px;
+    padding-top: 50px;
+    
+
+}
+.third5 textarea{
+    border-radius: 30px;
+}
+.third5 textarea::placeholder{
+       font-size: 22px;
+       text-align: center;
+}
+.button1 button{
+   background-color: brown;
+   border: none;
+   color: azure;
+    text-align: center;
+    margin-left: 400PX;
+    margin-top: 40PX;
+    height: 50px;
+    width: 200px;
+}
